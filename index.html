@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Little Story | Piu & Me</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --cream:#f8f0e8;
+  --pink:#e9c6c4;
+  --wine:#713e4d;
+  --ink:#382b30;
+  --gold:#bd9864;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:var(--cream);color:var(--ink);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+.hero{
+ min-height:100vh;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;text-align:center;
+ padding:35px 22px;position:relative;
+ background:radial-gradient(ellipse at 50% 40%,#f5dedb,#f8f0e8 72%);
+}
+.eyebrow{
+ font-size:10px;letter-spacing:4px;text-transform:uppercase;
+ color:var(--wine);margin-bottom:28px;
+}
+.hero h1{
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(48px,12vw,88px);font-weight:400;
+ line-height:.95;color:var(--wine);
+}
+.hero h1 em{display:block;font-weight:400}
+.hero p{
+ max-width:310px;line-height:1.9;font-size:13px;
+ margin:25px auto;color:#725d61;
+}
+.btn{
+ border:1px solid var(--wine);color:var(--wine);
+ background:transparent;padding:14px 25px;
+ letter-spacing:2px;font-size:10px;text-transform:uppercase;
+ cursor:pointer;transition:.3s;
+}
+.btn:hover{background:var(--wine);color:white}
+.star{
+ position:absolute;color:var(--gold);opacity:.65;
+ animation:twinkle 3s infinite alternate;
+}
+@keyframes twinkle{to{opacity:.15;transform:scale(.7)}}
+section{padding:85px 22px;max-width:760px;margin:auto}
+.kicker{
+ color:var(--wine);font-size:10px;letter-spacing:3px;
+ text-transform:uppercase;margin-bottom:16px;
+}
+h2{
+ font:400 clamp(37px,9vw,55px)/1.05 'Cormorant Garamond',serif;
+ color:var(--wine);margin-bottom:20px;
+}
+.intro{font:italic 21px/1.5 'Cormorant Garamond',serif}
+.bodycopy{font-size:13px;line-height:2;color:#705e60}
+.divider{
+ text-align:center;color:var(--gold);letter-spacing:12px;
+ padding:20px;
+}
+.timeline{border-left:1px solid #c8a9a0;margin:35px 0 0 8px}
+.entry{padding:0 0 42px 27px;position:relative}
+.entry:before{
+ content:'✦';position:absolute;left:-8px;top:0;
+ color:var(--gold);background:var(--cream);font-size:14px;
+}
+.date{font-size:10px;letter-spacing:2px;color:var(--wine)}
+.entry h3{
+ font:500 29px 'Cormorant Garamond',serif;
+ margin:9px 0;color:var(--wine);
+}
+.entry p{font-size:13px;line-height:1.9;color:#705e60}
+.memory{
+ background:#f0e1d9;padding:28px;margin:20px 0;
+ border:1px solid #e4cfc6;
+}
+.memory small{letter-spacing:2px;color:var(--wine)}
+.memory p{
+ font:italic 22px/1.5 'Cormorant Garamond',serif;
+ margin-top:12px;
+}
+.photo{
+ min-height:170px;background:#ead8d0;
+ border:8px solid #fffaf5;display:flex;
+ align-items:center;justify-content:center;
+ color:#967b78;font-size:11px;letter-spacing:2px;
+ margin:25px 0;box-shadow:0 8px 25px #65404412;
+}
+.final{
+ background:#432f3a;color:var(--cream);
+ max-width:none;text-align:center;padding:90px 25px;
+}
+.final h2{color:#f5dcd6}
+.final p{max-width:460px;margin:20px auto;line-height:2;font-size:13px;color:#e7d2ce}
+.signature{
+ font:italic 29px 'Cormorant Garamond',serif;
+ color:#edc6bc;margin-top:30px;
+}
+footer{text-align:center;padding:25px;font-size:10px;letter-spacing:2px;color:#927c7b}
+.reveal{opacity:0;transform:translateY(20px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <span class="star" style="top:15%;left:15%">✦</span>
+ <span class="star" style="top:28%;right:13%">✧</span>
+ <span class="star" style="bottom:20%;left:20%">✧</span>
+ <span class="star" style="bottom:15%;right:18%">✦</span>
+ <div class="eyebrow">A story written by two hearts</div>
+ <h1>Our Little <em>Story.</em></h1>
+ <p>22 August 2026 — 31 December 2026<br>
+ Some moments deserve to be remembered forever.</p>
+ <button class="btn" onclick="document.getElementById('beginning').scrollIntoView({behavior:'smooth'})">
+ Open our story ↓
+ </button>
+</header>
+
+<section id="beginning" class="reveal">
+ <div class="kicker">A little introduction</div>
+ <h2>Dear Piu,</h2>
+ <p class="intro">If someone asked me to describe these months, I wouldn't know where to begin.</p>
+ <br>
+ <p class="bodycopy">
+ Because it was never just about dates or conversations.
+ It was about the little moments, the unexpected smiles,
+ the silly arguments, the laughter and all those feelings
+ that slowly became a part of my everyday life.
+ </p>
+ <div class="divider">✦ ✧ ✦</div>
+ <p class="intro">So, here's a little place where I kept a piece of us.</p>
+</section>
+
+<section class="reveal">
+ <div class="kicker">The chapters of us</div>
+ <h2>Four months.<br>So many little moments.</h2>
+ <div class="timeline">
+
+  <div class="entry">
+   <div class="date">22 AUGUST 2026</div>
+   <h3>Where it all began</h3>
+   <p>Every story has a beginning. Ours has this date. A little beginning that became something worth holding close. This is where our journey starts.</p>
+  </div>
+
+  <div class="entry">
+   <div class="date">SEPTEMBER 2026</div>
+   <h3>Getting to know you</h3>
+   <p>Somewhere between the conversations, the laughter and the little details, you started becoming a very special part of my days. The ordinary started feeling a little less ordinary.</p>
+  </div>
+
+  <div class="entry">
+   <div class="date">OCTOBER 2026</div>
+   <h3>Little things, big feelings</h3>
+   <p>It is funny how the smallest things can become the biggest memories. The jokes, the teasing, the random talks and all the little moments that made this journey ours.</p>
+  </div>
+
+  <div class="entry">
+   <div class="date">NOVEMBER 2026</div>
+   <h3>A month to remember</h3>
+   <p>A month filled with special memories, your birthday and another reminder of how lucky I feel to have you in my life.</p>
+  </div>
+
+  <div class="entry">
+   <div class="date">DECEMBER 2026</div>
+   <h3>And here we are...</h3>
+   <p>We made it to the last chapter of this year. Not every day was perfect, but every experience gave us another chance to understand each other a little better.</p>
+  </div>
+
+ </div>
+</section>
+
+<section class="reveal">
+ <div class="kicker">A few things I adore</div>
+ <h2>Little things about you.</h2>
+ <div class="memory">
+  <small>01 — YOUR SMILE</small>
+  <p>The kind of little happiness I never get tired of.</p>
+ </div>
+ <div class="memory">
+  <small>02 — YOUR PAGLAMI</small>
+  <p>Because even your silly side has a special place in my heart.</p>
+ </div>
+ <div class="memory">
+  <small>03 — YOUR CARE</small>
+  <p>The little ways you make someone feel important.</p>
+ </div>
+ <div class="memory">
+  <small>04 — JUST BEING YOU</small>
+  <p>No perfect words needed. You are simply you.</p>
+ </div>
+</section>
+
+<section class="reveal">
+ <div class="kicker">Our memories</div>
+ <h2>A little gallery of us.</h2>
+ <p class="bodycopy">A few favourite pictures, screenshots and memories will live here.</p>
+ <div class="photo">YOUR FAVOURITE PHOTO 01</div>
+ <div class="photo">YOUR FAVOURITE PHOTO 02</div>
+ <div class="photo">YOUR FAVOURITE PHOTO 03</div>
+</section>
+
+<section class="final">
+ <div class="kicker" style="color:#e8bdb4">31 December 2026</div>
+ <h2>To another chapter of us.</h2>
+ <p>
+ Piu, I don't expect every day to be perfect.
+ I just hope we keep learning, understanding,
+ communicating and appreciating each other.
+ I hope we never stop finding happiness in the
+ smallest things, and never forget how special
+ it is to have someone who makes ordinary days
+ feel meaningful.
+ </p>
+ <p>
+ Thank you for being a part of my 2026.
+ Here's to more memories, more laughter,
+ more patience and more love.
+ </p>
+ <div class="signature">Always your Sagnik ♡</div>
+ <p style="font-family:'Cormorant Garamond';font-size:22px">
+ Happy New Year, my 11:11 wish.
+ </p>
+</section>
+
+<footer>MADE WITH LOVE · 22.08.26 — 31.12.26</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+  }
+ });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
